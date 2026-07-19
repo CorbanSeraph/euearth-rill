@@ -1,0 +1,21 @@
+{
+  "hall": "guild_rill",
+  "mode": "oneshot",
+  "at": "2026-07-18T21:57:46Z",
+  "files": [
+    "guilds/rill/guild.py",
+    "guilds/rill/tool.py",
+    "guilds/rill/__init__.py"
+  ],
+  "calls": [
+    {
+      "label": "oneshot guild_rill",
+      "seconds": 546.1,
+      "prompt_tokens": 2510,
+      "cached_tokens": 768,
+      "completion_tokens": 22367,
+      "cost_usd": 0.341
+    }
+  ],
+  "total_cost_usd": 0.341
+}

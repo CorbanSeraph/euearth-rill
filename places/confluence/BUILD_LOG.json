@@ -1,0 +1,20 @@
+{
+  "hall": "place_confluence",
+  "mode": "oneshot",
+  "at": "2026-07-19T02:44:43Z",
+  "files": [
+    "places/confluence/place.py",
+    "places/confluence/__init__.py"
+  ],
+  "calls": [
+    {
+      "label": "oneshot place_confluence",
+      "seconds": 466.3,
+      "prompt_tokens": 2643,
+      "cached_tokens": 768,
+      "completion_tokens": 14364,
+      "cost_usd": 0.2213
+    }
+  ],
+  "total_cost_usd": 0.2213
+}

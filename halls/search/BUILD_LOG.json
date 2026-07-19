@@ -1,0 +1,20 @@
+{
+  "hall": "search",
+  "mode": "oneshot",
+  "at": "2026-07-18T20:30:20Z",
+  "files": [
+    "halls/search/compass.py",
+    "halls/search/__init__.py"
+  ],
+  "calls": [
+    {
+      "label": "oneshot search",
+      "seconds": 296.4,
+      "prompt_tokens": 1648,
+      "cached_tokens": 0,
+      "completion_tokens": 11186,
+      "cost_usd": 0.1727
+    }
+  ],
+  "total_cost_usd": 0.1727
+}
